@@ -1,7 +1,12 @@
-<script setup></script>
+<script setup>
+import MianBanner from '@/components/MianBanner.vue';
+
+</script>
 
 <template>
   <div>
-    <h1>home page</h1>
+    <section>
+      <MianBanner />
+    </section>
   </div>
 </template>
