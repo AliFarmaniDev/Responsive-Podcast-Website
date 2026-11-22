@@ -49,10 +49,7 @@ onBeforeUnmount(stopRotation)
 
     <div class="relative mx-auto flex h-full max-w-7xl items-center px-5 sm:px-10 md:px-14">
       <Transition name="copy-fade" mode="out-in">
-        <div
-          :key="bannerStore.currentIndex"
-          class="max-w-xl text-white"
-        >
+        <div :key="bannerStore.currentIndex" class="max-w-xl text-white">
           <p class="mb-4 text-xs font-bold tracking-[0.24em] text-[#AAB91E] sm:text-sm">
             {{ bannerStore.banners[bannerStore.currentIndex].eyebrow }}
           </p>

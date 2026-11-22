@@ -18,8 +18,8 @@ const router = createRouter({
     {
       path: '/guest',
       name: 'guest',
-      component: () => import('../views/GuestView.vue'),  
-    }
+      component: () => import('../views/GuestView.vue'),
+    },
   ],
 })
 
