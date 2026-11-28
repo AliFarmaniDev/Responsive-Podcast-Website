@@ -6,6 +6,7 @@ import Container from '@/layouts/Container.vue'
 import { useLatestEpisodeStore } from '@/stores/latestEpisode'
 import AppButton from './app-components/AppButton.vue'
 import { ref } from 'vue'
+import Divider from './app-components/Divider.vue'
 
 const bannerIcons = [icons.youtube, icons.i, icons.spotify]
 const latestEpisodeStore = useLatestEpisodeStore()
@@ -22,9 +23,7 @@ function loadMoreEpisodes() {
 <template>
   <Container>
     <div class="flex items-center flex-col gap-14 mt-14">
-      <div class="flex w-40 h-0.5 self-start bg-[#9C9797]">
-        <!--divider-->
-      </div>
+      <Divider class="self-start" />
       <h2 class="self-start text-[38px] sm:text-[60px] text-[#333333]">
         {{ string.latestPodcast }}
       </h2>

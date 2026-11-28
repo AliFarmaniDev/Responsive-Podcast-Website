@@ -8,6 +8,13 @@ import podcast4 from './podcast4.png'
 import podcast5 from './podcast5.png'
 import podcastBanner from './podcastBanner.png'
 import frame707 from './Frame 707.png'
+import gurdian1 from './gurdina1.png'
+import gurdian2 from './gurdian2.png'
+import gurdian3 from './gurdian3.png'
+import guests1 from './guests1.png'
+import guests2 from './guests2.png'
+import guests3 from './guests3.png'
+import studio from './pexels-cottonbro-studio.png'
 
 export default {
   banner1,
@@ -20,4 +27,11 @@ export default {
   podcast5,
   podcastBanner,
   frame707,
+  gurdian1,
+  gurdian2,
+  gurdian3,
+  guests1,
+  guests2,
+  guests3,
+  studio,
 }

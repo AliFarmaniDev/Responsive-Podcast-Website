@@ -10,4 +10,9 @@ export default {
   applePodcast: 'Apple Podcasts',
   deezer: 'Deezer',
   audioMack: 'AudioMack',
+  guardians: 'Guardians',
+  studioText:
+    '“Overall, the Adulting Avenue podcast is for anyone who is navigating the challenges, opportunities, and adventures of adulthood and is looking for valuable insights, practical advice, and a supportive community to help them thrive in every aspect of their adult life.”',
+  studioTitle: 'Joshua Millier',
+  renownedGuests: 'Renowned Guests ',
 }
