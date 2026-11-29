@@ -13,10 +13,7 @@ import image from '@/assets/images/image.js'
       <div
         class="mx-auto flex w-full max-w-270 flex-col items-center rounded-[10px] bg-[#AAB91E] px-5 py-10 text-center text-[#252525] sm:px-10 sm:py-14 lg:px-16 lg:py-16"
       >
-        <span
-          class="mb-6 block h-px w-28 bg-[#252525] sm:w-32"
-          aria-hidden="true"
-        ></span>
+        <span class="mb-6 block h-px w-28 bg-[#252525] sm:w-32" aria-hidden="true"></span>
 
         <h2
           id="newsletter-heading"

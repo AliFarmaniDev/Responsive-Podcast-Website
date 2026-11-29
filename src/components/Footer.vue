@@ -30,7 +30,9 @@ import string from '@/assets/strings/string.js'
 
           <div>
             <p class="text-base text-[#F4F4F4] sm:text-lg">{{ string.visitUs }}</p>
-            <address class="mt-4 text-xl leading-tight font-bold not-italic text-[#AAB91E] sm:text-2xl lg:text-3xl">
+            <address
+              class="mt-4 text-xl leading-tight font-bold not-italic text-[#AAB91E] sm:text-2xl lg:text-3xl"
+            >
               {{ string.addressLine1 }}
               <br />
               {{ string.addressLine2 }}

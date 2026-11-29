@@ -15,7 +15,7 @@ import guests1 from './guests1.png'
 import guests2 from './guests2.png'
 import guests3 from './guests3.png'
 import studio from './pexels-cottonbro-studio.png'
-import contactUs from "./contactUs.png"
+import contactUs from './contactUs.png'
 
 export default {
   banner1,
@@ -35,5 +35,5 @@ export default {
   guests2,
   guests3,
   studio,
-  contactUs
+  contactUs,
 }
