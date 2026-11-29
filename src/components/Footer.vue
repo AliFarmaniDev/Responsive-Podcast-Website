@@ -6,7 +6,7 @@ import string from '@/assets/strings/string.js'
 <template>
   <footer class="w-full bg-[#111111] text-white">
     <Container>
-      <div class="py-14 sm:py-16 lg:min-h-[420px] lg:py-24">
+      <div class="py-14 sm:py-16 lg:min-h-105 lg:py-24">
         <div class="grid grid-cols-1 gap-10 sm:grid-cols-2 sm:gap-12 lg:grid-cols-3">
           <div>
             <p class="text-base text-[#F4F4F4] sm:text-lg">{{ string.partnerWithUs }}</p>
@@ -41,17 +41,14 @@ import string from '@/assets/strings/string.js'
         </div>
 
         <div
-          class="mt-16 flex flex-col gap-8 border-t border-white/5 pt-8 sm:mt-20 sm:flex-row sm:items-center sm:justify-between lg:mt-24"
+          class="mt-16 flex flex-col gap-8 pt-8 sm:mt-20 sm:flex-row sm:items-center sm:justify-between lg:mt-24"
         >
           <p class="whitespace-nowrap text-lg sm:text-xl">
             {{ string.brandName }} <span class="font-bold">{{ string.brandHighlight }}</span>
           </p>
-          <a
-            class="text-sm text-white transition hover:text-[#AAB91E] sm:text-base"
-            href="#"
-          >
+          <span class="text-sm text-white sm:text-base">
             {{ string.privacyPolicy }}
-          </a>
+          </span>
         </div>
       </div>
     </Container>
